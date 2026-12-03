@@ -150,7 +150,7 @@ int main(int argc, char** argv) {
 
     glutInitWindowSize(800, 600);
     glutInitWindowPosition(100, 100);
-    glutCreateWindow("SuperFan_V2.0.0");
+    glutCreateWindow("SuperFan_V2");
 
     glClearColor(0.15f, 0.15f, 0.18f, 1.0f);
 
